@@ -1,0 +1,11 @@
+name = "SylvesterCliffordBarrier"
+version = "1.0.0"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "SylvesterCliffordBarrier"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "AuditAxioms"
+srcDir = "lean"

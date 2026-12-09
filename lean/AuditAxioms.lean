@@ -1,0 +1,25 @@
+import SylvesterCliffordBarrier
+
+#print axioms SylvesterCliffordBarrier.ZOmega.normSq_eq_mul_conj
+#print axioms SylvesterCliffordBarrier.tao_S6_unitary
+#print axioms SylvesterCliffordBarrier.tao_S6_row_unitary
+#print axioms SylvesterCliffordBarrier.tao_S6_minor2_values
+#print axioms SylvesterCliffordBarrier.tao_S6_Z2_counts
+#print axioms SylvesterCliffordBarrier.Z2_sylvester_structure
+#print axioms SylvesterCliffordBarrier.tao_S6_minor3_spectrum
+#print axioms SylvesterCliffordBarrier.H3_bisection_involution
+#print axioms SylvesterCliffordBarrier.sylvester_conservation_integer_identity
+#print axioms SylvesterCliffordBarrier.Z2Fast_eq_Z2
+#print axioms SylvesterCliffordBarrier.S6_permutation_dichotomy
+#print axioms SylvesterCliffordBarrier.ZGauss.conj_mul
+#print axioms SylvesterCliffordBarrier.pauli1_algebra
+#print axioms SylvesterCliffordBarrier.two_commuting_dirac_5cliques
+#print axioms SylvesterCliffordBarrier.cl10_dirac_anticommutation
+#print axioms SylvesterCliffordBarrier.pauli4_cliques_hermitian
+#print axioms SylvesterCliffordBarrier.clifford_commutator_step
+#print axioms SylvesterCliffordBarrier.clifford_quadratic_closure
+#print axioms SylvesterCliffordBarrier.sylvester_range_from_cl10
+#print axioms SylvesterCliffordBarrier.young_lifting_inequality
+#print axioms SylvesterCliffordBarrier.singular_value_minor_bound
+#print axioms SylvesterCliffordBarrier.O4_orthogonal
+#print axioms SylvesterCliffordBarrier.n4_O4_escapes_M4

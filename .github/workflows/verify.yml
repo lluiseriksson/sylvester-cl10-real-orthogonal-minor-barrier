@@ -1,0 +1,36 @@
+name: Verify Lean 4 and Zero-Float SymPy
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-zero-float:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install sympy pytest
+      - name: Run zero-float AST audit and SymPy tests
+        run: |
+          python scripts/verify_zero_float.py
+          pytest -v
+
+  lean4-formalization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build Lean 4 theorems (-DwarningAsError=true) and audit axioms
+        run: |
+          lake build SylvesterCliffordBarrier
+          lake env lean lean/AuditAxioms.lean
+          ! grep -rn "sorry\|native_decide\|axiom " lean/
