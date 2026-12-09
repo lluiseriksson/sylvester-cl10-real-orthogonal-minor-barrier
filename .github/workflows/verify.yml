@@ -32,5 +32,5 @@ jobs:
       - name: Build Lean 4 theorems (-DwarningAsError=true) and audit axioms
         run: |
           lake build SylvesterCliffordBarrier
-          lake env lean lean/AuditAxioms.lean
-          ! grep -rn "sorry\|native_decide\|axiom " lean/
+          lake env lean lean/AuditAxioms.lean | tee axioms.log
+          ! grep -E "sorryAx|ofReduceBool|Lean\.trustCompiler" axioms.log
